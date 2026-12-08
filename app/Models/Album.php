@@ -3,18 +3,22 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Album extends Model
 {
-    public function photos()
-    {
-        return $this->hasMany(Photo::class);
-    }
-
     protected $fillable = [
         'name',
         'event_date',
         'description',
         'cover_image',
     ];
+
+    /**
+     * @return HasMany<Photo, $this>
+     */
+    public function photos(): HasMany
+    {
+        return $this->hasMany(Photo::class);
+    }
 }

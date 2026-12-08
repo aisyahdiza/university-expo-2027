@@ -3,17 +3,21 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class QuestionOption extends Model
 {
-    public function question()
-    {
-        return $this->belongsTo(Question::class);
-    }
-
     protected $fillable = [
         'question_id',
         'label',
         'content',
     ];
+
+    /**
+     * @return BelongsTo<Question, $this>
+     */
+    public function question(): BelongsTo
+    {
+        return $this->belongsTo(Question::class);
+    }
 }

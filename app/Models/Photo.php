@@ -3,18 +3,22 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Photo extends Model
 {
-    public function album()
-    {
-        return $this->belongsTo(Album::class);
-    }
-
     protected $fillable = [
         'album_id',
         'title',
         'image',
         'caption',
     ];
+
+    /**
+     * @return BelongsTo<Album, $this>
+     */
+    public function album(): BelongsTo
+    {
+        return $this->belongsTo(Album::class);
+    }
 }

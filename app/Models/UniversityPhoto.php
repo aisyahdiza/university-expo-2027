@@ -3,17 +3,21 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class UniversityPhoto extends Model
 {
-    public function university()
-    {
-        return $this->belongsTo(University::class);
-    }
-
     protected $fillable = [
         'university_id',
         'image',
         'caption',
     ];
+
+    /**
+     * @return BelongsTo<University, $this>
+     */
+    public function university(): BelongsTo
+    {
+        return $this->belongsTo(University::class);
+    }
 }

@@ -3,14 +3,10 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class University extends Model
 {
-    public function photos()
-    {
-        return $this->hasMany(UniversityPhoto::class);
-    }
-
     protected $fillable = [
         'name',
         'type',
@@ -20,4 +16,12 @@ class University extends Model
         'registration_url',
         'logo',
     ];
+
+    /**
+     * @return HasMany<UniversityPhoto, $this>
+     */
+    public function photos(): HasMany
+    {
+        return $this->hasMany(UniversityPhoto::class);
+    }
 }
