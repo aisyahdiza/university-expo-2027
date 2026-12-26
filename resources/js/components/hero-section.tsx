@@ -16,10 +16,7 @@ export default function HeroSection() {
         <section className="hero">
             <nav className="hero-navbar">
                 <a href="/" className="hero-logo">
-                    <img
-                        src="/images/hero/logo.svg"
-                        alt="University Expo"
-                    />
+                    <img src="/images/hero/logo.svg" alt="University Expo" />
                 </a>
 
                 <button
@@ -60,20 +57,15 @@ export default function HeroSection() {
                         </span>
 
                         <span className="hero-title-bottom">
-                            <span className="hero-title-expo">
-                                EXPO
-                            </span>
+                            <span className="hero-title-expo">EXPO</span>
 
-                            <span className="hero-title-year">
-                                2027
-                            </span>
+                            <span className="hero-title-year">2027</span>
                         </span>
                     </h1>
                 </div>
 
                 <p className="hero-description">
-                    Menjelajah Ruang Mimpi, 
-                    Menemukan Langkah Pasti
+                    Menjelajah Ruang Mimpi, Menemukan Langkah Pasti
                 </p>
             </main>
 
