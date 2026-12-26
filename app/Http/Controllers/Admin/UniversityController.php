@@ -75,6 +75,8 @@ class UniversityController extends Controller
 
             $validated['logo'] = $request->file('logo')
                 ->store('universities', 'public');
+        } else {
+            unset($validated['logo']);
         }
 
         $university->update($validated);
