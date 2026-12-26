@@ -15,8 +15,7 @@
 
 @font-face {
     font-family: 'Black Han Sans';
-    src: url('/public/fonts/black-han-sans/BlackHanSans.ttf')
-        format('truetype');
+    src: url('/public/fonts/black-han-sans/BlackHanSans.ttf') format('truetype');
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -26,8 +25,7 @@
 
 @font-face {
     font-family: 'Nunito Sans';
-    src: url('/public/fonts/nunito-sans/NunitoSans.ttf')
-        format('truetype');
+    src: url('/public/fonts/nunito-sans/NunitoSans.ttf') format('truetype');
     font-weight: 200 1000;
     font-style: normal;
     font-display: swap;
@@ -96,7 +94,7 @@
 
 :root {
     /* Brand colors */
-    --expo-blue: #0006B4;
+    --expo-blue: #0006b4;
     --expo-blue-dark: #10118a;
     --expo-blue-light: #4548e8;
 
@@ -169,7 +167,7 @@
     --sidebar-foreground: #171717;
     --sidebar-primary: #1719b8;
     --sidebar-primary-foreground: #ffffff;
-    --sidebar-accent: #eeeeF8;
+    --sidebar-accent: #eeeef8;
     --sidebar-accent-foreground: #171717;
     --sidebar-border: #e7e7ed;
     --sidebar-ring: #4548e8;
@@ -474,7 +472,9 @@
     background: #ffffff;
 
     outline: none;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
 .form-input:focus,
@@ -658,7 +658,7 @@
     z-index: 3;
 
     max-width: 620px;
-    margin: 0 auto ;
+    margin: 0 auto;
 
     color: rgba(255, 255, 255, 1);
     font-size: 26px;
