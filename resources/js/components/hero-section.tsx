@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import AboutExpoSection from '@/components/about-expo-section';
+import FooterSection from '@/components/footer';
 
 const navigation = [
     { label: 'Beranda', href: '/' },
@@ -86,6 +87,7 @@ export default function HeroSection() {
             </section>
 
             <AboutExpoSection />
+            <FooterSection />
         </>
     );
 }
