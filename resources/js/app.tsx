@@ -13,6 +13,7 @@ void createInertiaApp({
     layout: (name) => {
         switch (true) {
             case name === 'welcome':
+                case name === 'universities':
                 return null;
             case name.startsWith('auth/'):
                 return AuthLayout;
@@ -38,3 +39,4 @@ void createInertiaApp({
 
 // This will set light / dark mode on load...
 initializeTheme();
+

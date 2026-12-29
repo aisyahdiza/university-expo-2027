@@ -1,48 +1,11 @@
-import { useState } from 'react';
 import AboutExpoSection from '@/components/about-expo-section';
-
-const navigation = [
-    { label: 'Beranda', href: '/' },
-    { label: 'Tentang Expo', href: '#tentang' },
-    { label: 'Timeline Expo', href: '#timeline' },
-    { label: 'Bank Soal', href: '#bank-soal' },
-    { label: 'Seleksi', href: '#seleksi' },
-    { label: 'Galeri', href: '#galeri' },
-];
+import SiteNavbar from '@/components/site-navbar';
 
 export default function HeroSection() {
-    const [menuOpen, setMenuOpen] = useState(false);
-    
     return (
         <>
             <section className="hero">
-                <nav className="hero-navbar">
-                    <a href="/" className="hero-logo">
-                        <img src="/images/hero/logo.svg" alt="University Expo" />
-                    </a>
-
-                    <button
-                        type="button"
-                        className="hero-menu-toggle"
-                        aria-label="Toggle navigation"
-                        aria-expanded={menuOpen}
-                        onClick={() => setMenuOpen(!menuOpen)}
-                    >
-                        {menuOpen ? '✕' : '☰'}
-                    </button>
-
-                    <div className={`hero-nav-links ${menuOpen ? 'is-open' : ''}`}>
-                        {navigation.map((item) => (
-                            <a
-                                key={item.label}
-                                href={item.href}
-                                onClick={() => setMenuOpen(false)}
-                            >
-                                {item.label}
-                            </a>
-                        ))}
-                    </div>
-                </nav>
+                <SiteNavbar />
 
                 <main className="hero-content">
                     <div className="hero-title-wrapper">
