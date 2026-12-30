@@ -56,22 +56,7 @@ export default function FooterSection() {
                             target="_blank"
                             rel="noreferrer"
                         >
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <rect
-                                    x="3"
-                                    y="3"
-                                    width="18"
-                                    height="18"
-                                    rx="5"
-                                />
-                                <circle cx="12" cy="12" r="4" />
-                                <circle
-                                    className="social-dot"
-                                    cx="17.5"
-                                    cy="6.5"
-                                    r="1"
-                                />
-                            </svg>
+                           <img src="/images/social/instagram.svg" alt="Instagram" />
                         </a>
 
                         <a
@@ -80,10 +65,7 @@ export default function FooterSection() {
                             target="_blank"
                             rel="noreferrer"
                         >
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M14 3v11.2a4.2 4.2 0 1 1-3.5-4.14" />
-                                <path d="M14 3c.5 3 2.5 5 5 5.5" />
-                            </svg>
+                            <img src="/images/social/tiktok.svg" alt="TikTok" />
                         </a>
 
                         <a
@@ -92,10 +74,7 @@ export default function FooterSection() {
                             target="_blank"
                             rel="noreferrer"
                         >
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.3-4.7a8.5 8.5 0 1 1 16.2-4.1Z" />
-                                <path d="M9 8.5c.4 2.5 2 4.1 4.5 5l1.2-1.2 2 1c-.2 1.3-1.1 2-2.4 2-3.5-.5-6.3-3.3-6.8-6.8 0-1.3.7-2.2 2-2.4l1 2L9 8.5Z" />
-                            </svg>
+                            <img src="/images/social/whatsapp.svg" alt="WhatsApp" />
                         </a>
                     </div>
                 </div>
