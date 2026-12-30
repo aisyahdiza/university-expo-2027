@@ -22,12 +22,6 @@ export default function AboutExpoSection() {
 
     return (
         <section id="tentang" className="about-section">
-            <img
-                src="/images/hero/bottom-pattern.svg"
-                alt=""
-                aria-hidden="true"
-                className="about-pattern"
-            />
             <div className="about-container">
                 {/* Perkenalan Expo */}
                 <div className="about-intro">

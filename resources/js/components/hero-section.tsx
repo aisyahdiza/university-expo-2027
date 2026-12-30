@@ -39,15 +39,10 @@ export default function HeroSection() {
                     aria-hidden="true"
                     className="hero-decoration"
                 />
-
-                <img
-                    src="/images/hero/bottom-pattern.svg"
-                    alt=""
-                    aria-hidden="true"
-                    className="hero-bottom-pattern"
-                />
             </section>
-
+            <div className="pattern-divider">
+                <img src="/images/hero/Union.svg" alt="" aria-hidden="true" />
+            </div>
             <AboutExpoSection />
         </>
     );
