@@ -2,6 +2,7 @@
 import { Head, Link } from '@inertiajs/react';
 import { ArrowLeft, ArrowRight, ListFilter, MapPin } from 'lucide-react';
 import { useState } from 'react';
+import FooterSection from '@/components/footer';
 import SiteNavbar from '@/components/site-navbar';
 import { UNIVERSITIES } from '@/data/universities';
 import type { UniversityType } from '@/data/universities';
@@ -99,21 +100,21 @@ export default function Universities() {
                     </div>
                 </header>
 
-                <div className="mt-14 grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
+                <div className="mt-14 grid grid-cols-2 gap-3 sm:gap-12 lg:grid-cols-4">
                     {shown.map((university) => (
                         <article
                             key={university.name}
-                            className="mx-auto flex w-full max-w-64 flex-col overflow-hidden rounded-2xl bg-gray-100 text-center shadow-2xl"
+                            className="mx-auto flex w-full max-w-64 min-w-0 flex-col overflow-hidden rounded-2xl bg-gray-100 text-center shadow-2xl"
                         >
                             {university.image ? (
                                 <img
                                     src={university.image}
                                     alt={`Gedung ${university.name}`}
                                     loading="lazy"
-                                    className="h-36 w-full object-cover"
+                                    className="h-24 w-full object-cover sm:h-36"
                                 />
                             ) : (
-                                <div className="h-36 w-full bg-blue-200" />
+                                <div className="h-24 w-full bg-blue-200 sm:h-36" />
                             )}
 
                             {university.logo ? (
@@ -121,27 +122,28 @@ export default function Universities() {
                                     src={university.logo}
                                     alt={`Logo ${university.name}`}
                                     loading="lazy"
-                                    className="relative mx-auto -mt-8 size-16 rounded-full bg-white object-contain p-1"
+                                    className="relative mx-auto -mt-6 size-12 rounded-full bg-white object-contain p-1 sm:-mt-8 sm:size-16"
                                 />
                             ) : (
-                                <div className="relative mx-auto -mt-8 size-16 rounded-full border-4 border-white bg-blue-100" />
+                                <div className="relative mx-auto -mt-6 size-12 rounded-full border-4 border-white bg-blue-100 sm:-mt-8 sm:size-16" />
                             )}
 
-                            <div className="flex flex-1 flex-col items-center px-3 pt-3 pb-4">
-                                <h2 className="font-extrabold text-[#0b1250]">
+                            <div className="flex flex-1 flex-col items-center px-2 pt-2 pb-3 sm:px-3 sm:pt-3 sm:pb-4">
+                                <h2 className="text-sm leading-tight font-extrabold break-words text-[#0b1250] sm:text-base">
                                     {university.name}
                                 </h2>
-                                <p className="mt-1 flex items-center gap-1 text-sm text-[#0b1250]">
-                                    <MapPin className="size-4 shrink-0" />
+                                <p className="mt-1 flex items-center gap-1 text-xs text-[#0b1250] sm:text-sm">
+                                    <MapPin className="size-3 shrink-0 sm:size-4" />
                                     {university.location}
                                 </p>
-                                <div className="mt-auto pt-4">
+                                <div className="mt-auto pt-3 sm:pt-4">
                                     <a
                                         href="#"
                                         onClick={(e) => e.preventDefault()}
-                                        className="inline-flex items-center gap-2 rounded-lg bg-blue-600 px-4 py-1.5 text-sm font-semibold text-white hover:bg-blue-700"
+                                        className="inline-flex items-center gap-2 rounded-lg bg-blue-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-700 sm:px-4 sm:text-sm"
                                     >
-                                        Detail <ArrowRight className="size-4" />
+                                        Detail{' '}
+                                        <ArrowRight className="size-3 sm:size-4" />
                                     </a>
                                 </div>
                             </div>
@@ -150,7 +152,7 @@ export default function Universities() {
                 </div>
             </main>
 
-            {/* Footer nyusul di sini */}
+            <FooterSection />
         </div>
     );
 }

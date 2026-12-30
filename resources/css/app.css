@@ -1,5 +1,4 @@
 @import 'tailwindcss';
-
 @import 'tw-animate-css';
 
 @source '../views';
@@ -11,8 +10,6 @@
    1. CUSTOM FONTS
    ======================================== */
 
-/* Black Han Sans - Display Font */
-
 @font-face {
     font-family: 'Black Han Sans';
     src: url('/public/fonts/black-han-sans/BlackHanSans.ttf') format('truetype');
@@ -20,8 +17,6 @@
     font-style: normal;
     font-display: swap;
 }
-
-/* Nunito Sans - Regular */
 
 @font-face {
     font-family: 'Nunito Sans';
@@ -46,38 +41,28 @@
 
     --color-background: var(--background);
     --color-foreground: var(--foreground);
-
     --color-card: var(--card);
     --color-card-foreground: var(--card-foreground);
-
     --color-popover: var(--popover);
     --color-popover-foreground: var(--popover-foreground);
-
     --color-primary: var(--primary);
     --color-primary-foreground: var(--primary-foreground);
-
     --color-secondary: var(--secondary);
     --color-secondary-foreground: var(--secondary-foreground);
-
     --color-muted: var(--muted);
     --color-muted-foreground: var(--muted-foreground);
-
     --color-accent: var(--accent);
     --color-accent-foreground: var(--accent-foreground);
-
     --color-destructive: var(--destructive);
     --color-destructive-foreground: var(--destructive-foreground);
-
     --color-border: var(--border);
     --color-input: var(--input);
     --color-ring: var(--ring);
-
     --color-chart-1: var(--chart-1);
     --color-chart-2: var(--chart-2);
     --color-chart-3: var(--chart-3);
     --color-chart-4: var(--chart-4);
     --color-chart-5: var(--chart-5);
-
     --color-sidebar: var(--sidebar);
     --color-sidebar-foreground: var(--sidebar-foreground);
     --color-sidebar-primary: var(--sidebar-primary);
@@ -89,65 +74,54 @@
 }
 
 /* ========================================
-   3. GLOBAL DESIGN TOKENS
+   3. DESIGN TOKENS
    ======================================== */
 
 :root {
-    /* Brand colors */
+    /* Brand */
     --expo-blue: #0006b4;
     --expo-blue-dark: #10118a;
     --expo-blue-light: #0069ff;
-
     --expo-yellow: #ffe34d;
     --expo-pink: #f74791;
     --expo-orange: #ff8a00;
     --expo-purple: #9665e8;
     --expo-cyan: #92f9fe;
 
-    /* Neutral colors */
+    /* Neutral */
     --expo-white: #ffffff;
     --expo-black: #171717;
     --expo-gray: #737373;
     --expo-gray-light: #f4f4f7;
     --expo-border: #e7e7ed;
 
-    /* Semantic colors */
+    /* Semantic */
     --background: #ffffff;
     --foreground: #171717;
-
     --card: #ffffff;
     --card-foreground: #171717;
-
     --popover: #ffffff;
     --popover-foreground: #171717;
-
     --primary: #1719b8;
     --primary-foreground: #ffffff;
-
     --secondary: #f1f1f7;
     --secondary-foreground: #171717;
-
     --muted: #f4f4f7;
     --muted-foreground: #737373;
-
     --accent: #fff4a8;
     --accent-foreground: #171717;
-
     --destructive: #dc2626;
     --destructive-foreground: #ffffff;
-
     --border: #e7e7ed;
     --input: #e7e7ed;
     --ring: #4548e8;
 
-    /* Layout */
+    /* Layout & spacing */
     --container-width: 1440px;
     --page-padding: 64px;
-
-    /* Spacing */
     --section-spacing: 96px;
 
-    /* Border radius */
+    /* Radius */
     --radius: 12px;
     --radius-small: 8px;
     --radius-medium: 16px;
@@ -157,10 +131,6 @@
     /* Shadows */
     --shadow-card: 0 4px 20px rgba(20, 20, 60, 0.06);
     --shadow-hover: 0 12px 32px rgba(20, 20, 60, 0.12);
-
-    /* Font fallback */
-    --font-heading: 'Black Han Sans', sans-serif;
-    --font-body: 'Nunito Sans', sans-serif;
 
     /* Sidebar */
     --sidebar: #f8f8fc;
@@ -180,36 +150,24 @@
     --chart-5: #9665e8;
 }
 
-/* ========================================
-   4. DARK MODE
-   ======================================== */
-
 .dark {
     --background: #151522;
     --foreground: #f8f8fc;
-
     --card: #202031;
     --card-foreground: #f8f8fc;
-
     --popover: #202031;
     --popover-foreground: #f8f8fc;
-
     --primary: #7779ff;
     --primary-foreground: #ffffff;
-
     --secondary: #303044;
     --secondary-foreground: #f8f8fc;
-
     --muted: #303044;
     --muted-foreground: #b5b5c5;
-
     --accent: #3b3450;
     --accent-foreground: #ffffff;
-
     --border: #39394b;
     --input: #39394b;
     --ring: #7779ff;
-
     --sidebar: #202031;
     --sidebar-foreground: #f8f8fc;
     --sidebar-primary: #7779ff;
@@ -221,7 +179,7 @@
 }
 
 /* ========================================
-   5. GLOBAL RESET
+   4. BASE
    ======================================== */
 
 @layer base {
@@ -237,7 +195,6 @@
 
     body {
         @apply bg-background text-foreground;
-
         margin: 0;
         min-width: 320px;
         font-family: var(--font-body);
@@ -247,12 +204,7 @@
         -webkit-font-smoothing: antialiased;
     }
 
-    h1,
-    h2,
-    h3,
-    h4,
-    h5,
-    h6 {
+    h1, h2, h3, h4, h5, h6 {
         margin-top: 0;
         font-family: var(--font-body);
         font-weight: 700;
@@ -273,10 +225,7 @@
         max-width: 100%;
     }
 
-    button,
-    input,
-    textarea,
-    select {
+    button, input, textarea, select {
         font: inherit;
     }
 
@@ -290,8 +239,17 @@
     }
 }
 
+/* Potong ornamen di batas bawah halaman */
+html {
+    overflow-x: hidden;
+}
+
+body {
+    overflow: clip;
+}
+
 /* ========================================
-   6. GLOBAL LAYOUT
+   5. LAYOUT & TYPOGRAPHY
    ======================================== */
 
 .container {
@@ -310,12 +268,20 @@
     margin-bottom: 40px;
 }
 
+.section-title,
+.display-text {
+    font-family: var(--font-heading);
+    font-weight: 400;
+}
+
 .section-title {
     margin-bottom: 16px;
-    font-family: var(--font-heading);
     font-size: clamp(2rem, 4vw, 3.5rem);
-    font-weight: 400;
     line-height: 1.1;
+}
+
+.display-text {
+    line-height: 1.05;
 }
 
 .section-description {
@@ -323,50 +289,24 @@
     font-size: 1.05rem;
 }
 
-/* ========================================
-   TYPOGRAPHY
-   ======================================== */
-
-/* Display headings */
-.display-text {
-    font-family: var(--font-heading);
-    font-weight: 400;
-    line-height: 1.05;
-}
-
-/* Nunito Sans weights */
-.text-regular {
-    font-family: var(--font-body);
-    font-weight: 400;
-}
-
-.text-medium {
-    font-family: var(--font-body);
-    font-weight: 500;
-}
-
-.text-semibold {
-    font-family: var(--font-body);
-    font-weight: 600;
-}
-
-.text-bold {
-    font-family: var(--font-body);
-    font-weight: 700;
-}
-
-.text-extrabold {
-    font-family: var(--font-body);
-    font-weight: 800;
-}
-
+.text-regular,
+.text-medium,
+.text-semibold,
+.text-bold,
+.text-extrabold,
 .text-weight-black {
     font-family: var(--font-body);
-    font-weight: 900;
 }
 
+.text-regular { font-weight: 400; }
+.text-medium { font-weight: 500; }
+.text-semibold { font-weight: 600; }
+.text-bold { font-weight: 700; }
+.text-extrabold { font-weight: 800; }
+.text-weight-black { font-weight: 900; }
+
 /* ========================================
-   7. GLOBAL BUTTONS
+   6. BUTTONS, CARDS, FORMS
    ======================================== */
 
 .btn {
@@ -374,16 +314,12 @@
     align-items: center;
     justify-content: center;
     gap: 8px;
-
     min-height: 46px;
     padding: 12px 24px;
-
     border: 1px solid transparent;
     border-radius: var(--radius-pill);
-
     font-weight: 600;
     text-align: center;
-
     transition:
         background 0.2s ease,
         color 0.2s ease,
@@ -434,17 +370,12 @@
     background: var(--expo-blue);
 }
 
-/* ========================================
-   8. GLOBAL CARDS
-   ======================================== */
-
 .card {
     padding: 24px;
     border: 1px solid var(--expo-border);
     border-radius: var(--radius-medium);
     background: var(--expo-white);
     box-shadow: var(--shadow-card);
-
     transition:
         transform 0.2s ease,
         box-shadow 0.2s ease;
@@ -455,22 +386,15 @@
     box-shadow: var(--shadow-hover);
 }
 
-/* ========================================
-   9. GLOBAL FORM ELEMENTS
-   ======================================== */
-
 .form-input,
 .form-select,
 .form-textarea {
     width: 100%;
     padding: 12px 16px;
-
     border: 1px solid var(--expo-border);
     border-radius: var(--radius-small);
-
     color: var(--expo-black);
     background: #ffffff;
-
     outline: none;
     transition:
         border-color 0.2s ease,
@@ -485,29 +409,44 @@
 }
 
 /* ========================================
-   10. HERO LANDING PAGE
+   7. HERO
    ======================================== */
 
 .hero {
     position: relative;
+    isolation: isolate;
     display: flex;
     flex-direction: column;
-
     min-height: 100vh;
     overflow: hidden;
-
     color: #ffffff;
     background: var(--expo-blue);
+}
+
+/* Bayangan gelap di area navbar */
+.hero::before {
+    content: '';
+    position: absolute;
+    z-index: -2;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 260px;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 70, 0.55) 0%,
+        rgba(0, 0, 70, 0.35) 50%,
+        rgba(0, 0, 70, 0) 100%
+    );
+    pointer-events: none;
 }
 
 .hero-navbar {
     position: relative;
     z-index: 10;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     width: 100%;
     max-width: var(--container-width);
     margin-inline: auto;
@@ -518,14 +457,11 @@
     content: '';
     position: absolute;
     z-index: -1;
-
     top: 0;
     bottom: -60px;
     left: 50%;
-
     width: 100vw;
     transform: translateX(-50%);
-
     background: linear-gradient(to bottom, rgba(5, 5, 80, 0.85), transparent);
     pointer-events: none;
 }
@@ -546,7 +482,6 @@
     color: #ffffff;
     font-size: 1.05rem;
     font-weight: 600;
-
     transition: color 0.2s ease;
 }
 
@@ -556,13 +491,10 @@
 
 .hero-menu-toggle {
     display: none;
-
     width: 44px;
     height: 44px;
-
     border: 1px solid rgba(255, 255, 255, 0.4);
     border-radius: 10px;
-
     color: #ffffff;
     background: transparent;
     font-size: 1.4rem;
@@ -571,16 +503,13 @@
 .hero-content {
     position: relative;
     z-index: 2;
-
     display: flex;
     flex: 1;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-
     width: 100%;
     padding: 80px var(--page-padding) 120px;
-
     text-align: center;
 }
 
@@ -591,9 +520,24 @@
     margin-inline: auto;
 }
 
-/* ========================================
-   HERO TITLE
-======================================== */
+/* Cahaya di belakang maskot */
+.hero .hero-title-wrapper::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    top: -10px;
+    left: 8%;
+    width: min(700px, 80vw);
+    aspect-ratio: 1.4;
+    transform: translate(-45%, -45%);
+    background: radial-gradient(
+        closest-side,
+        rgba(210, 210, 255, 0.65),
+        rgba(150, 150, 255, 0.3) 50%,
+        rgba(150, 150, 255, 0) 100%
+    );
+    pointer-events: none;
+}
 
 .hero-title {
     display: flex;
@@ -611,7 +555,6 @@
     align-items: baseline;
     justify-content: center;
     gap: 12px;
-
     background: linear-gradient(
         90deg,
         #f6f6f6 0%,
@@ -619,52 +562,45 @@
         #ffa109 70%,
         #ffe34d 100%
     );
-
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-
     filter: drop-shadow(0 0 13px rgba(255, 255, 255, 0.54));
 }
 
-/* UNIVERSITY */
 .hero-title-university {
     display: block;
     color: #ffe34d;
-
     font-size: 130px;
     line-height: 0.74;
     letter-spacing: -5px;
-
     text-shadow:
         0 0 13px rgba(255, 255, 255, 0.54),
         0 1px 2px rgba(0, 0, 0, 0.25);
 }
 
-/* EXPO */
+.hero-title-expo,
+.hero-title-year {
+    line-height: 1;
+}
+
 .hero-title-expo {
     font-size: 150px;
-    line-height: 1;
     letter-spacing: -7px;
 }
 
-/* 2027 */
 .hero-title-year {
     font-size: 168px;
-    line-height: 1;
     letter-spacing: -8px;
 }
 
 .hero-mascot {
     position: absolute;
     z-index: 2;
-
-    top: -160px;
+    top: -100px;
     left: 5%;
-
     width: clamp(100px, 16vw, 220px);
     height: auto;
-
     object-fit: contain;
     pointer-events: none;
 }
@@ -672,223 +608,47 @@
 .hero-description {
     position: relative;
     z-index: 3;
-
     max-width: 620px;
     margin: 0 auto;
-
-    color: rgba(255, 255, 255, 1);
+    color: #ffffff;
     font-size: 26px;
     line-height: 1.7;
 }
 
-.hero-decoration {
+.hero .hero-decoration,
+.hero .hero-bottom-pattern {
     position: absolute;
-    z-index: 1;
-
-    top: 0;
+    z-index: -1;
     right: 0;
-
-    width: 50%;
     height: auto;
-
+    margin: 0;
+    transform: none;
     pointer-events: none;
 }
 
-.hero-bottom-pattern {
-    position: absolute;
-    right: 0;
+.hero .hero-decoration {
+    top: 0;
+    bottom: auto;
+    left: auto;
+    width: 50%;
+    max-width: none;
+}
+
+.hero .hero-bottom-pattern {
+    top: auto;
     bottom: 0;
     left: 0;
-
     width: 100%;
-    height: auto;
-
-    pointer-events: none;
 }
 
 /* ========================================
-   11. RESPONSIVE
+   8. ABOUT & TIMELINE
    ======================================== */
-
-/* Tablet */
-@media (max-width: 1024px) {
-    :root {
-        --page-padding: 36px;
-        --section-spacing: 72px;
-    }
-
-    .hero-nav-links {
-        gap: 18px;
-    }
-
-    .hero-nav-links a {
-        font-size: 0.95rem;
-    }
-
-    .hero-mascot {
-        top: -120px;
-        left: 0;
-    }
-
-    .hero-title-university {
-        font-size: 12vw;
-        letter-spacing: -0.05em;
-    }
-
-    .hero-title-expo {
-        font-size: 14vw;
-        letter-spacing: -0.05em;
-    }
-
-    .hero-title-year {
-        font-size: 15vw;
-        letter-spacing: -0.05em;
-    }
-
-    .hero-title-bottom {
-        gap: 10px;
-    }
-
-    .hero-description {
-        font-size: 20px;
-        max-width: 540px;
-    }
-}
-
-/* Mobile */
-@media (max-width: 768px) {
-    :root {
-        --page-padding: 24px;
-        --section-spacing: 56px;
-    }
-
-    .container {
-        padding-inline: var(--page-padding);
-    }
-
-    .hero-navbar {
-        padding: 18px var(--page-padding);
-    }
-
-    .hero-logo img {
-        width: 130px;
-    }
-
-    .hero-menu-toggle {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-    }
-
-    .hero-nav-links {
-        position: absolute;
-        top: calc(100% + 8px);
-        right: var(--page-padding);
-        left: var(--page-padding);
-
-        display: none;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-
-        padding: 12px;
-
-        border: 1px solid rgba(255, 255, 255, 0.2);
-        border-radius: var(--radius-medium);
-
-        background: var(--expo-blue-dark);
-        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
-    }
-
-    .hero-nav-links.is-open {
-        display: flex;
-    }
-
-    .hero-nav-links a {
-        padding: 12px;
-        font-size: 1rem;
-    }
-
-    .hero-content {
-        padding: 100px 24px 120px;
-    }
-
-    .hero-title-university {
-        font-size: clamp(52px, 11vw, 90px);
-        letter-spacing: -0.05em;
-    }
-
-    .hero-title-expo {
-        font-size: clamp(60px, 12vw, 100px);
-        letter-spacing: -0.05em;
-    }
-
-    .hero-title-year {
-        font-size: clamp(66px, 13vw, 110px);
-        letter-spacing: -0.05em;
-    }
-
-    .hero-title-bottom {
-        gap: 8px;
-    }
-
-    .hero-mascot {
-        top: -120px;
-        left: -8px;
-        width: clamp(90px, 25vw, 150px);
-    }
-
-    .hero-description {
-        font-size: 18px;
-        max-width: 90%;
-    }
-
-    .section-heading {
-        margin-bottom: 28px;
-    }
-}
-
-/* Small mobile */
-@media (max-width: 480px) {
-    .hero-title-university {
-        font-size: 48px;
-    }
-
-    .hero-title-expo {
-        font-size: 56px;
-    }
-
-    .hero-title-year {
-        font-size: 62px;
-    }
-
-    .hero-title-bottom {
-        gap: 6px;
-    }
-
-    .hero-mascot {
-        top: -90px;
-        left: -12px;
-        width: 100px;
-    }
-
-    .hero-description {
-        font-size: 16px;
-        line-height: 1.5;
-    }
-
-    .btn {
-        width: 100%;
-    }
-}
-
-/* ========================================
-   ABOUT EXPO
-======================================== */
 
 .about-section {
     position: relative;
-    padding: 110px 6%;
+    padding: 14vw 6% 110px;
+    scroll-margin-top: -80px;
     overflow: hidden;
     color: var(--expo-white);
     background: linear-gradient(
@@ -939,13 +699,17 @@
     max-width: 590px;
 }
 
+.about-eyebrow,
+.timeline-phase {
+    color: var(--expo-yellow);
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
 .about-eyebrow {
     display: inline-block;
     margin-bottom: 14px;
-    color: var(--expo-yellow);
     font-size: 13px;
-    font-weight: 900;
-    letter-spacing: 2px;
 }
 
 .about-title {
@@ -987,8 +751,6 @@
     margin: 0;
 }
 
-/* Timeline */
-
 .about-timeline {
     margin-top: 120px;
 }
@@ -996,20 +758,10 @@
 .timeline-list {
     position: relative;
     display: flex;
-    max-width: 850px;
     flex-direction: column;
     gap: 24px;
+    max-width: 850px;
     margin: 0 auto;
-}
-
-.timeline-list::before {
-    position: absolute;
-    top: 35px;
-    bottom: 35px;
-    left: 27px;
-    width: 2px;
-    background: rgba(255, 255, 255, 0.3);
-    content: '';
 }
 
 .timeline-item {
@@ -1017,6 +769,17 @@
     display: grid;
     grid-template-columns: 56px 1fr;
     gap: 22px;
+}
+
+/* Garis penghubung antar bulatan */
+.timeline-item:not(:last-child)::before {
+    content: '';
+    position: absolute;
+    top: 28px;
+    left: 27px;
+    width: 2px;
+    height: calc(100% + 24px);
+    background: rgba(255, 255, 255, 0.3);
 }
 
 .timeline-marker {
@@ -1045,10 +808,7 @@
 
 .timeline-phase {
     margin-bottom: 10px;
-    color: var(--expo-yellow);
     font-size: 12px;
-    font-weight: 900;
-    letter-spacing: 2px;
 }
 
 .timeline-content h3 {
@@ -1098,103 +858,9 @@
     font-weight: 800;
 }
 
-/* About responsive */
-
-@media (max-width: 900px) {
-    .about-section {
-        padding: 80px 5%;
-    }
-
-    .about-intro {
-        gap: 32px;
-    }
-
-    .about-timeline {
-        margin-top: 85px;
-    }
-}
-
-@media (max-width: 700px) {
-    .about-intro {
-        grid-template-columns: 1fr;
-        gap: 36px;
-    }
-
-    .about-emblem {
-        max-width: 240px;
-    }
-
-    .about-copy {
-        max-width: none;
-    }
-
-    .about-heading {
-        margin-bottom: 32px;
-    }
-
-    .about-timeline {
-        margin-top: 75px;
-    }
-
-    .timeline-list {
-        gap: 18px;
-    }
-
-    .timeline-item {
-        grid-template-columns: 42px 1fr;
-        gap: 14px;
-    }
-
-    .timeline-list::before {
-        left: 20px;
-    }
-
-    .timeline-marker {
-        width: 42px;
-        height: 42px;
-        font-size: 12px;
-    }
-
-    .timeline-content {
-        padding: 21px;
-        border-radius: 18px;
-    }
-
-    .timeline-content h3 {
-        font-size: 18px;
-    }
-}
-
-@media (max-width: 480px) {
-    .about-section {
-        padding: 65px 20px;
-    }
-
-    .about-description,
-    .about-heading > p {
-        font-size: 15px;
-    }
-
-    .about-heading {
-        margin-bottom: 28px;
-    }
-
-    .timeline-content {
-        padding: 18px;
-    }
-
-    .timeline-content h3 {
-        font-size: 16px;
-    }
-
-    .timeline-content > p {
-        font-size: 14px;
-    }
-
-    .timeline-activity {
-        font-size: 12px;
-    }
-}
+/* ========================================
+   9. PATTERN DIVIDER & ORNAMEN EXPLORE
+   ======================================== */
 
 .pattern-divider {
     position: relative;
@@ -1211,20 +877,50 @@
     pointer-events: none;
 }
 
-.about-section {
-    padding-top: 14vw;
-    scroll-margin-top: -80px;
+#universitas {
+    position: relative;
+    z-index: 1;
+    overflow-x: clip !important;
+    overflow-y: visible !important;
+}
+
+#universitas::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    top: -500px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: url('/public/images/ornaments/up-down-squares.png') center / 100% auto no-repeat;
+    opacity: 0.6;
+    pointer-events: none;
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0,
+        #000 300px,
+        #000 calc(100% - 450px),
+        transparent 100%
+    );
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0,
+        #000 300px,
+        #000 calc(100% - 450px),
+        transparent 100%
+    );
 }
 
 /* ========================================
-   FOOTER
-======================================== */
+   10. FOOTER
+   ======================================== */
 
 .footer {
     position: relative;
+    z-index: 2; /* di atas ornamen Explore */
+    isolation: isolate;
     padding: 42px 5.5% 30px;
     color: var(--expo-white);
-
     background:
         radial-gradient(
             ellipse 75% 85% at 50% 115%,
@@ -1342,10 +1038,188 @@
 }
 
 /* ========================================
-   FOOTER RESPONSIVE
-======================================== */
+   11. RESPONSIVE (urutan jangan diubah)
+   ======================================== */
+
+@media (max-width: 1024px) {
+    :root {
+        --page-padding: 36px;
+        --section-spacing: 72px;
+    }
+
+    .hero-nav-links {
+        gap: 18px;
+    }
+
+    .hero-nav-links a {
+        font-size: 0.95rem;
+    }
+
+    .hero-mascot {
+        top: -120px;
+        left: 0;
+    }
+
+    .hero-title-university,
+    .hero-title-expo,
+    .hero-title-year {
+        letter-spacing: -0.05em;
+    }
+
+    .hero-title-university { font-size: 12vw; }
+    .hero-title-expo { font-size: 14vw; }
+    .hero-title-year { font-size: 15vw; }
+
+    .hero-title-bottom {
+        gap: 10px;
+    }
+
+    .hero-description {
+        max-width: 540px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .about-section {
+        padding: 14vw 5% 80px;
+    }
+
+    .about-intro {
+        gap: 32px;
+    }
+
+    .about-timeline {
+        margin-top: 85px;
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --page-padding: 24px;
+        --section-spacing: 56px;
+    }
+
+    .hero-navbar {
+        padding: 18px var(--page-padding);
+    }
+
+    .hero-logo img {
+        width: 130px;
+    }
+
+    .hero-menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hero-nav-links {
+        position: absolute;
+        top: calc(100% + 8px);
+        right: var(--page-padding);
+        left: var(--page-padding);
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: var(--radius-medium);
+        background: var(--expo-blue-dark);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .hero-nav-links.is-open {
+        display: flex;
+    }
+
+    .hero-nav-links a {
+        padding: 12px;
+        font-size: 1rem;
+    }
+
+    .hero-content {
+        padding: 100px 24px 120px;
+    }
+
+    .hero-title-university { font-size: clamp(52px, 11vw, 90px); }
+    .hero-title-expo { font-size: clamp(60px, 12vw, 100px); }
+    .hero-title-year { font-size: clamp(66px, 13vw, 110px); }
+
+    .hero-title-bottom {
+        gap: 8px;
+    }
+
+    .hero-mascot {
+        left: -8px;
+        width: clamp(90px, 25vw, 150px);
+    }
+
+    .hero-description {
+        max-width: 90%;
+        font-size: 18px;
+    }
+
+    .section-heading {
+        margin-bottom: 28px;
+    }
+}
 
 @media (max-width: 700px) {
+    /* About & timeline */
+    .about-intro {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .about-emblem {
+        max-width: 240px;
+    }
+
+    .about-copy {
+        max-width: none;
+    }
+
+    .about-heading {
+        margin-bottom: 32px;
+    }
+
+    .about-timeline {
+        margin-top: 75px;
+    }
+
+    .timeline-list {
+        gap: 18px;
+    }
+
+    .timeline-item {
+        grid-template-columns: 42px 1fr;
+        gap: 14px;
+    }
+
+    .timeline-item:not(:last-child)::before {
+        top: 21px;
+        left: 20px;
+        height: calc(100% + 18px);
+    }
+
+    .timeline-marker {
+        width: 42px;
+        height: 42px;
+        font-size: 12px;
+    }
+
+    .timeline-content {
+        padding: 21px;
+        border-radius: 18px;
+    }
+
+    .timeline-content h3 {
+        font-size: 18px;
+    }
+
+    /* Footer */
     .footer {
         padding: 38px 6% 25px;
     }
@@ -1367,13 +1241,69 @@
     }
 
     .footer-bottom {
-        align-items: flex-start;
         flex-direction: column-reverse;
+        align-items: flex-start;
         gap: 20px;
     }
 
     .footer-socials {
         gap: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Hero */
+    .hero-title-university { font-size: 48px; }
+    .hero-title-expo { font-size: 56px; }
+    .hero-title-year { font-size: 62px; }
+
+    .hero-title-bottom {
+        gap: 6px;
+    }
+
+    .hero-mascot {
+        top: -90px;
+        left: -12px;
+        width: 100px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    /* About & timeline */
+    .about-section {
+        padding: 14vw 20px 65px;
+    }
+
+    .about-description,
+    .about-heading > p {
+        font-size: 15px;
+    }
+
+    .about-heading {
+        margin-bottom: 28px;
+    }
+
+    .timeline-content {
+        padding: 18px;
+    }
+
+    .timeline-content h3 {
+        font-size: 16px;
+    }
+
+    .timeline-content > p {
+        font-size: 14px;
+    }
+
+    .timeline-activity {
+        font-size: 12px;
     }
 }
 
@@ -1389,79 +1319,4 @@
     .footer-bottom p {
         font-size: 11px;
     }
-}
-
-.hero {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-}
-
-.hero .hero-decoration {
-    position: absolute;
-    top: 0;
-    right: 0;
-    left: auto;
-    bottom: auto;
-    width: 50%;
-    max-width: none;
-    height: auto;
-    margin: 0;
-    transform: none;
-    z-index: -1;
-    pointer-events: none;
-}
-
-.hero .hero-bottom-pattern {
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    top: auto;
-    width: 100%;
-    height: auto;
-    margin: 0;
-    transform: none;
-    z-index: -1;
-    pointer-events: none;
-}
-
-/* bayangan gelap di area navbar */
-.hero::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 260px;
-    background: linear-gradient(
-        to bottom,
-        rgba(0, 0, 70, 0.55) 0%,
-        rgba(0, 0, 70, 0.35) 50%,
-        rgba(0, 0, 70, 0) 100%
-    );
-    z-index: -2;
-    pointer-events: none;
-}
-
-/* cahaya di belakang maskot */
-.hero .hero-title-wrapper {
-    position: relative;
-}
-
-.hero .hero-title-wrapper::before {
-    content: '';
-    position: absolute;
-    top: -10px;
-    left: 8%;
-    width: min(700px, 80vw);
-    aspect-ratio: 1.4;
-    transform: translate(-45%, -45%);
-    background: radial-gradient(
-        closest-side,
-        rgba(210, 210, 255, 0.65),
-        rgba(150, 150, 255, 0.3) 50%,
-        rgba(150, 150, 255, 0) 100%
-    );
-    z-index: -1;
-    pointer-events: none;
 }

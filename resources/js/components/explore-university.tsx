@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import type { PointerEvent } from 'react';
 import { Link } from '@inertiajs/react';
 import { UNIVERSITIES } from '@/data/universities';
+import UniversityMascot from '@/components/university-mascot';
 
 const TOTAL = UNIVERSITIES.length;
 const STEP = 200;
@@ -57,6 +58,7 @@ export default function ExploreUniversity() {
                 <h2 className="text-4xl font-black text-white md:text-5xl">
                     Explore your University!!!
                 </h2>
+<div className="... relative isolate">   {/* div carousel kamu: tambah "relative isolate" */}
 
                 <div
                     className="relative mt-14 h-[430px] cursor-grab touch-pan-y select-none active:cursor-grabbing"
@@ -134,14 +136,15 @@ export default function ExploreUniversity() {
                         );
                     })}
                 </div>
-
+</div>
                 {/* TOMBOL NAVIGASI */}
                 <div className="mt-6 flex justify-center gap-4">
                     <button
                         type="button"
                         aria-label="Sebelumnya"
                         onClick={() => move(-1)}
-                        className="size-11 rounded-full bg-white text-2xl text-[#11118a]"
+                        className="size-11 rounded-full bg-white/20 text-white border border-white/50 backdrop-blur-sm hover:bg-white/35 text-2xl text-[#11118a]"
+                        
                     >
                         ‹
                     </button>
@@ -150,13 +153,14 @@ export default function ExploreUniversity() {
                         type="button"
                         aria-label="Berikutnya"
                         onClick={() => move(1)}
-                        className="size-11 rounded-full bg-white text-2xl text-[#11118a]"
+                        className="size-11 rounded-full bg-white/20 text-white border border-white/50 backdrop-blur-sm hover:bg-white/35 text-2xl text-[#11118a]"
                     >
                         ›
                     </button>
                 </div>
 
                 {/* TOMBOL LIHAT SEMUA */}
+                <UniversityMascot />
                 <Link
                     href="/universities"
                     className="mt-10 inline-block rounded-lg bg-[#ffe34d] px-12 py-3 font-semibold text-[#0b1250] shadow-lg hover:bg-yellow-300"
@@ -167,3 +171,7 @@ export default function ExploreUniversity() {
         </section>
     );
 }
+
+<div className="[zoom:0.75] sm:[zoom:1]">
+    {/* carousel yang sekarang, biarin aja */}
+</div>

@@ -1,3 +1,4 @@
+import TimelineMascot from '@/components/timeline-mascot';
 export default function AboutExpoSection() {
     const timeline = [
         {
@@ -62,6 +63,7 @@ export default function AboutExpoSection() {
                     </div>
 
                     <div className="timeline-list">
+                        <TimelineMascot />
                         {timeline.map((item, index) => (
                             <article
                                 key={item.phase}
