@@ -96,13 +96,13 @@
     /* Brand colors */
     --expo-blue: #0006b4;
     --expo-blue-dark: #10118a;
-    --expo-blue-light: #0069FF;
+    --expo-blue-light: #0069ff;
 
-    --expo-yellow: #FFE34D;
-    --expo-pink: #F74791;
-    --expo-orange: #FF8A00;
+    --expo-yellow: #ffe34d;
+    --expo-pink: #f74791;
+    --expo-orange: #ff8a00;
     --expo-purple: #9665e8;
-    --expo-cyan: #92F9FE;
+    --expo-cyan: #92f9fe;
 
     /* Neutral colors */
     --expo-white: #ffffff;
@@ -526,11 +526,7 @@
     width: 100vw;
     transform: translateX(-50%);
 
-    background: linear-gradient(
-        to bottom,
-        rgba(5, 5, 80, 0.85),
-        transparent
-    );
+    background: linear-gradient(to bottom, rgba(5, 5, 80, 0.85), transparent);
     pointer-events: none;
 }
 
@@ -1307,7 +1303,6 @@
         font-size: 12px;
     }
 }
-
 
 /* ========================================
    FOOTER

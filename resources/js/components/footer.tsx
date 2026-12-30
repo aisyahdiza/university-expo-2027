@@ -1,4 +1,3 @@
-
 const footerNavigation = [
     {
         title: 'Jelajahi',
@@ -48,9 +47,7 @@ export default function FooterSection() {
                 <div className="footer-divider" />
 
                 <div className="footer-bottom">
-                    <p>
-                        © University Expo 2027. All rights reserved.
-                    </p>
+                    <p>© University Expo 2027. All rights reserved.</p>
 
                     <div className="footer-socials">
                         <a
@@ -60,9 +57,20 @@ export default function FooterSection() {
                             rel="noreferrer"
                         >
                             <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <rect x="3" y="3" width="18" height="18" rx="5" />
+                                <rect
+                                    x="3"
+                                    y="3"
+                                    width="18"
+                                    height="18"
+                                    rx="5"
+                                />
                                 <circle cx="12" cy="12" r="4" />
-                                <circle className="social-dot" cx="17.5" cy="6.5" r="1" />
+                                <circle
+                                    className="social-dot"
+                                    cx="17.5"
+                                    cy="6.5"
+                                    r="1"
+                                />
                             </svg>
                         </a>
 
