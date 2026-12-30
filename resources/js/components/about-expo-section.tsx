@@ -22,66 +22,45 @@ export default function AboutExpoSection() {
 
     return (
         <section id="tentang" className="about-section">
+            <img
+                src="/images/hero/bottom-pattern.svg"
+                alt=""
+                aria-hidden="true"
+                className="about-pattern"
+            />
             <div className="about-container">
                 {/* Perkenalan Expo */}
                 <div className="about-intro">
-                    <div className="about-copy">
-                        <span className="about-eyebrow">
-                            GET TO KNOW
-                        </span>
+                    <img
+                        src="/images/about/emblem.png"
+                        alt="Logo University Expo"
+                        className="about-emblem"
+                    />
 
+                    <div className="about-copy">
                         <h2 className="section-title about-title">
-                            APA ITU UNIVERSITY EXPO?
+                            University Expo
                         </h2>
 
                         <p className="about-description">
                             University Expo 2027 merupakan wadah eksplorasi
-                            pendidikan tinggi bagi siswa SMA/SMK sederajat
-                            untuk mengenal berbagai pilihan perguruan tinggi,
+                            pendidikan tinggi bagi siswa SMA/SMK sederajat untuk
+                            mengenal berbagai pilihan perguruan tinggi,
                             memperoleh informasi seputar dunia perkuliahan,
                             serta mempersiapkan langkah menuju pendidikan
                             tinggi.
                         </p>
 
-                        <a href="#timeline" className="about-link">
-                            Kenali rangkaian kegiatan kami
-                            <span aria-hidden="true">↓</span>
+                        <a href="#timeline" className="about-button">
+                            Lihat Rangkaian Kegiatan ↓
                         </a>
-                    </div>
-
-                    {/* Visual Expo */}
-                    <div
-                        className="about-visual"
-                        aria-label="University Expo 2027"
-                    >
-                        <div className="about-visual-orbit orbit-one" />
-                        <div className="about-visual-orbit orbit-two" />
-
-                        <span className="about-visual-small">
-                            YOUR FUTURE STARTS HERE
-                        </span>
-
-                        <div className="about-visual-year">
-                            <span>EXPO</span>
-                            <strong>2027</strong>
-                        </div>
-
-                        <div className="about-visual-sticker sticker-top">
-                            DREAM BIG!
-                        </div>
-
-                        <div className="about-visual-sticker sticker-bottom">
-                            EXPLORE YOUR FUTURE ✦
-                        </div>
                     </div>
                 </div>
 
                 {/* Timeline Expo */}
                 <div id="timeline" className="about-timeline">
                     <div className="about-heading">
-                        <span className="about-eyebrow">
-                            SAVE THE DATE
-                        </span>
+                        <span className="about-eyebrow">SAVE THE DATE</span>
 
                         <h2 className="section-title about-title">
                             OUR JOURNEY STARTS HERE
@@ -95,7 +74,9 @@ export default function AboutExpoSection() {
                                 className={`timeline-item ${item.className}`}
                             >
                                 <div className="timeline-marker">
-                                    <span>{String(index + 1).padStart(2, '0')}</span>
+                                    <span>
+                                        {String(index + 1).padStart(2, '0')}
+                                    </span>
                                 </div>
 
                                 <div className="timeline-content">

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import AboutExpoSection from '@/components/about-expo-section';
+import FooterSection from '@/components/footer';
 
 const navigation = [
     { label: 'Beranda', href: '/' },
@@ -12,13 +13,16 @@ const navigation = [
 
 export default function HeroSection() {
     const [menuOpen, setMenuOpen] = useState(false);
-    
+
     return (
         <>
             <section className="hero">
                 <nav className="hero-navbar">
                     <a href="/" className="hero-logo">
-                        <img src="/images/hero/logo.svg" alt="University Expo" />
+                        <img
+                            src="/images/hero/logo.svg"
+                            alt="University Expo"
+                        />
                     </a>
 
                     <button
@@ -31,7 +35,9 @@ export default function HeroSection() {
                         {menuOpen ? '✕' : '☰'}
                     </button>
 
-                    <div className={`hero-nav-links ${menuOpen ? 'is-open' : ''}`}>
+                    <div
+                        className={`hero-nav-links ${menuOpen ? 'is-open' : ''}`}
+                    >
                         {navigation.map((item) => (
                             <a
                                 key={item.label}
@@ -86,6 +92,7 @@ export default function HeroSection() {
             </section>
 
             <AboutExpoSection />
+            <FooterSection />
         </>
     );
 }
