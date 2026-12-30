@@ -56,7 +56,10 @@ export default function FooterSection() {
                             target="_blank"
                             rel="noreferrer"
                         >
-                           <img src="/images/social/instagram.svg" alt="Instagram" />
+                            <img
+                                src="/images/social/instagram.svg"
+                                alt="Instagram"
+                            />
                         </a>
 
                         <a
@@ -74,7 +77,10 @@ export default function FooterSection() {
                             target="_blank"
                             rel="noreferrer"
                         >
-                            <img src="/images/social/whatsapp.svg" alt="WhatsApp" />
+                            <img
+                                src="/images/social/whatsapp.svg"
+                                alt="WhatsApp"
+                            />
                         </a>
                     </div>
                 </div>
