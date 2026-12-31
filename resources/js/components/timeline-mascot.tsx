@@ -6,7 +6,9 @@ const clamp = (n: number, min = 0, max = 1) => Math.min(max, Math.max(min, n));
 // Kurva bezier 4 titik, supaya jalur terbangnya melengkung
 const bezier = (t: number, a: number, b: number, c: number, d: number) => {
     const u = 1 - t;
-    return u * u * u * a + 3 * u * u * t * b + 3 * u * t * t * c + t * t * t * d;
+    return (
+        u * u * u * a + 3 * u * u * t * b + 3 * u * t * t * c + t * t * t * d
+    );
 };
 
 export default function TimelineMascot() {
@@ -19,7 +21,9 @@ export default function TimelineMascot() {
         const section = el?.closest('section');
         if (!el || !list || !section) return;
 
-        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const reduced = window.matchMedia(
+            '(prefers-reduced-motion: reduce)',
+        ).matches;
         let current = 0;
         let frame = 0;
 
@@ -38,13 +42,21 @@ export default function TimelineMascot() {
             const endX = Math.min(rect.width, rect.width + room - size / 2 - 4);
 
             const vh = window.innerHeight;
-            const target = reduced ? 1 : clamp((vh * 1.25 - (rect.top + endY)) / (vh * 0.65));
+            const target = reduced
+                ? 1
+                : clamp((vh * 1.25 - (rect.top + endY)) / (vh * 0.65));
 
             const prev = current;
             current += (target - current) * (reduced ? 1 : 0.08); // gerak halus
             const t = current;
 
-            const x = bezier(t, rect.width / 2, rect.width * 0.4, rect.width * 1.12, endX);
+            const x = bezier(
+                t,
+                rect.width / 2,
+                rect.width * 0.4,
+                rect.width * 1.12,
+                endX,
+            );
             const y = bezier(t, -260, endY * 0.1, -60, endY);
             const tilt = clamp((current - prev) * 900, -22, 22); // miring saat melaju
             const scale = 0.35 + 0.65 * t;
@@ -72,7 +84,11 @@ export default function TimelineMascot() {
                 onClick={() => setJumping(true)}
                 onAnimationEnd={() => setJumping(false)}
             >
-                <img src="/images/ornaments/mascot.png" alt="" draggable={false} />
+                <img
+                    src="/images/ornaments/mascot.png"
+                    alt=""
+                    draggable={false}
+                />
             </button>
         </div>
     );

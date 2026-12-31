@@ -35,9 +35,10 @@ const toggle = <T,>(list: T[], value: T) =>
         : [...list, value];
 
 const chipClass = (active: boolean) =>
-    `rounded-full border px-4 py-1.5 text-sm ${active
-        ? 'border-blue-600 bg-blue-600 font-bold text-white'
-        : 'border-gray-300 text-[#0b1250] hover:bg-blue-50'
+    `rounded-full border px-4 py-1.5 text-sm ${
+        active
+            ? 'border-blue-600 bg-blue-600 font-bold text-white'
+            : 'border-gray-300 text-[#0b1250] hover:bg-blue-50'
     }`;
 
 export default function Universities() {
@@ -121,9 +122,13 @@ export default function Universities() {
                                             <button
                                                 key={type}
                                                 type="button"
-                                                aria-pressed={types.includes(type)}
+                                                aria-pressed={types.includes(
+                                                    type,
+                                                )}
                                                 onClick={() =>
-                                                    setTypes(toggle(types, type))
+                                                    setTypes(
+                                                        toggle(types, type),
+                                                    )
                                                 }
                                                 className={chipClass(
                                                     types.includes(type),
@@ -142,9 +147,13 @@ export default function Universities() {
                                             <button
                                                 key={city}
                                                 type="button"
-                                                aria-pressed={cities.includes(city)}
+                                                aria-pressed={cities.includes(
+                                                    city,
+                                                )}
                                                 onClick={() =>
-                                                    setCities(toggle(cities, city))
+                                                    setCities(
+                                                        toggle(cities, city),
+                                                    )
                                                 }
                                                 className={chipClass(
                                                     cities.includes(city),
@@ -199,7 +208,9 @@ export default function Universities() {
 
                         <div className="space-y-8">
                             {TYPES.map((type) => {
-                                const items = shown.filter((u) => u.type === type);
+                                const items = shown.filter(
+                                    (u) => u.type === type,
+                                );
 
                                 if (items.length === 0) {
                                     return null;
@@ -222,7 +233,9 @@ export default function Universities() {
                                                 >
                                                     {university.image ? (
                                                         <img
-                                                            src={university.image}
+                                                            src={
+                                                                university.image
+                                                            }
                                                             alt={`Gedung ${university.name}`}
                                                             loading="lazy"
                                                             className="h-24 w-full object-cover sm:h-36"
@@ -233,7 +246,9 @@ export default function Universities() {
 
                                                     {university.logo ? (
                                                         <img
-                                                            src={university.logo}
+                                                            src={
+                                                                university.logo
+                                                            }
                                                             alt={`Logo ${university.name}`}
                                                             loading="lazy"
                                                             className="relative mx-auto -mt-6 size-12 rounded-full bg-white object-contain p-1 sm:-mt-8 sm:size-16"
@@ -248,7 +263,9 @@ export default function Universities() {
                                                         </h2>
                                                         <p className="mt-1 flex items-center gap-1 text-xs text-[#0b1250] sm:text-sm">
                                                             <MapPin className="size-3 shrink-0 sm:size-4" />
-                                                            {university.location}
+                                                            {
+                                                                university.location
+                                                            }
                                                         </p>
                                                         <div className="mt-auto pt-3 sm:pt-4">
                                                             <a

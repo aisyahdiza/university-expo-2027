@@ -204,7 +204,12 @@
         -webkit-font-smoothing: antialiased;
     }
 
-    h1, h2, h3, h4, h5, h6 {
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
         margin-top: 0;
         font-family: var(--font-body);
         font-weight: 700;
@@ -225,7 +230,10 @@
         max-width: 100%;
     }
 
-    button, input, textarea, select {
+    button,
+    input,
+    textarea,
+    select {
         font: inherit;
     }
 
@@ -298,12 +306,24 @@ body {
     font-family: var(--font-body);
 }
 
-.text-regular { font-weight: 400; }
-.text-medium { font-weight: 500; }
-.text-semibold { font-weight: 600; }
-.text-bold { font-weight: 700; }
-.text-extrabold { font-weight: 800; }
-.text-weight-black { font-weight: 900; }
+.text-regular {
+    font-weight: 400;
+}
+.text-medium {
+    font-weight: 500;
+}
+.text-semibold {
+    font-weight: 600;
+}
+.text-bold {
+    font-weight: 700;
+}
+.text-extrabold {
+    font-weight: 800;
+}
+.text-weight-black {
+    font-weight: 900;
+}
 
 /* ========================================
    6. BUTTONS, CARDS, FORMS
@@ -892,7 +912,8 @@ body {
     bottom: 0;
     left: 0;
     width: 100%;
-    background: url('/public/images/ornaments/up-down-squares.png') center / 100% auto no-repeat;
+    background: url('/public/images/ornaments/up-down-squares.png') center /
+        100% auto no-repeat;
     opacity: 0.6;
     pointer-events: none;
     -webkit-mask-image: linear-gradient(
@@ -1066,9 +1087,15 @@ body {
         letter-spacing: -0.05em;
     }
 
-    .hero-title-university { font-size: 12vw; }
-    .hero-title-expo { font-size: 14vw; }
-    .hero-title-year { font-size: 15vw; }
+    .hero-title-university {
+        font-size: 12vw;
+    }
+    .hero-title-expo {
+        font-size: 14vw;
+    }
+    .hero-title-year {
+        font-size: 15vw;
+    }
 
     .hero-title-bottom {
         gap: 10px;
@@ -1143,9 +1170,15 @@ body {
         padding: 100px 24px 120px;
     }
 
-    .hero-title-university { font-size: clamp(52px, 11vw, 90px); }
-    .hero-title-expo { font-size: clamp(60px, 12vw, 100px); }
-    .hero-title-year { font-size: clamp(66px, 13vw, 110px); }
+    .hero-title-university {
+        font-size: clamp(52px, 11vw, 90px);
+    }
+    .hero-title-expo {
+        font-size: clamp(60px, 12vw, 100px);
+    }
+    .hero-title-year {
+        font-size: clamp(66px, 13vw, 110px);
+    }
 
     .hero-title-bottom {
         gap: 8px;
@@ -1253,9 +1286,15 @@ body {
 
 @media (max-width: 480px) {
     /* Hero */
-    .hero-title-university { font-size: 48px; }
-    .hero-title-expo { font-size: 56px; }
-    .hero-title-year { font-size: 62px; }
+    .hero-title-university {
+        font-size: 48px;
+    }
+    .hero-title-expo {
+        font-size: 56px;
+    }
+    .hero-title-year {
+        font-size: 62px;
+    }
 
     .hero-title-bottom {
         gap: 6px;

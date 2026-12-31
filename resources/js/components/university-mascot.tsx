@@ -13,7 +13,9 @@ export default function UniversityMascot() {
         const el = ref.current;
         if (!anchor || !el) return;
 
-        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const reduced = window.matchMedia(
+            '(prefers-reduced-motion: reduce)',
+        ).matches;
         let current = 0;
         let frame = 0;
 
@@ -23,7 +25,9 @@ export default function UniversityMascot() {
             const rect = anchor.getBoundingClientRect();
             const vh = window.innerHeight;
             const size = el.offsetWidth;
-            const target = reduced ? 1 : clamp((vh * 1.1 - rect.top) / (vh * 0.45));
+            const target = reduced
+                ? 1
+                : clamp((vh * 1.1 - rect.top) / (vh * 0.45));
 
             const prev = current;
             current += (target - current) * (reduced ? 1 : 0.08);
@@ -47,9 +51,19 @@ export default function UniversityMascot() {
     return (
         <div
             ref={anchorRef}
-            style={{ position: 'relative', zIndex: 50, width: '100%', height: 0, alignSelf: 'stretch' }}
+            style={{
+                position: 'relative',
+                zIndex: 50,
+                width: '100%',
+                height: 0,
+                alignSelf: 'stretch',
+            }}
         >
-            <div ref={ref} className="tl-mascot" style={{ width: 'clamp(120px, 28vw, 170px)' }}>
+            <div
+                ref={ref}
+                className="tl-mascot"
+                style={{ width: 'clamp(120px, 28vw, 170px)' }}
+            >
                 <span className="tl-mascot-bubble" aria-hidden="true">
                     {jumping ? 'Ayo jelajahi!' : 'Cari kampusmu!'}
                 </span>
@@ -61,7 +75,11 @@ export default function UniversityMascot() {
                     onClick={() => setJumping(true)}
                     onAnimationEnd={() => setJumping(false)}
                 >
-                    <img src="/images/ornaments/mascot.png" alt="" draggable={false} />
+                    <img
+                        src="/images/ornaments/mascot.png"
+                        alt=""
+                        draggable={false}
+                    />
                 </button>
             </div>
         </div>
